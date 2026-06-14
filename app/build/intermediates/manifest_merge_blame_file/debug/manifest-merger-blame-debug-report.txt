@@ -1,0 +1,63 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.ledgersync"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <queries>
+11-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:4:5-6:15
+12        <package android:name="com.example.stocksync" />
+12-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:5:9-57
+12-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:5:18-54
+13    </queries>
+14
+15    <application
+15-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:8:5-30:19
+16        android:allowBackup="true"
+16-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:9:9-35
+17        android:debuggable="true"
+18        android:extractNativeLibs="false"
+19        android:label="Ledger"
+19-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:10:9-31
+20        android:supportsRtl="true"
+20-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:11:9-35
+21        android:theme="@android:style/Theme.Material.Light" >
+21-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:12:9-60
+22        <activity
+22-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:14:9-21:20
+23            android:name="com.example.ledgersync.MainActivity"
+23-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:15:13-41
+24            android:exported="true" >
+24-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:16:13-36
+25            <intent-filter>
+25-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:17:13-20:29
+26                <action android:name="android.intent.action.MAIN" />
+26-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:18:17-69
+26-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:18:25-66
+27
+28                <category android:name="android.intent.category.LAUNCHER" />
+28-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:19:17-77
+28-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:19:27-74
+29            </intent-filter>
+30        </activity>
+31
+32        <service
+32-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:23:9-29:19
+33            android:name="com.example.ledgersync.EndpointService"
+33-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:24:13-44
+34            android:exported="true" >
+34-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:25:13-36
+35            <intent-filter>
+35-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:26:13-28:29
+36                <action android:name="com.example.channel.BIND" />
+36-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:27:17-67
+36-->C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:27:25-64
+37            </intent-filter>
+38        </service>
+39    </application>
+40
+41</manifest>

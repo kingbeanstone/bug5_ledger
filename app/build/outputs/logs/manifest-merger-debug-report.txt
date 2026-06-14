@@ -1,0 +1,79 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:2:1-35:12
+INJECTED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:2:1-35:12
+	package
+		INJECTED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:4:5-77
+	android:name
+		ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:4:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_DATA_SYNC
+ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:5:5-87
+	android:name
+		ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:5:22-84
+queries
+ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:7:5-9:15
+package#com.example.stocksync
+ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:8:9-57
+	android:name
+		ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:8:18-54
+application
+ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:11:5-34:19
+INJECTED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:11:5-34:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml
+	android:supportsRtl
+		ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:14:9-35
+	android:label
+		ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:13:9-31
+	android:allowBackup
+		ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:12:9-35
+	android:theme
+		ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:15:9-60
+activity#com.example.ledgersync.MainActivity
+ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:17:9-24:20
+	android:exported
+		ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:19:13-36
+	android:name
+		ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:18:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:20:13-23:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:21:17-69
+	android:name
+		ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:21:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:22:17-77
+	android:name
+		ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:22:27-74
+service#com.example.ledgersync.EndpointService
+ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:26:9-33:19
+	android:exported
+		ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:28:13-36
+	android:foregroundServiceType
+		ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:29:13-53
+	android:name
+		ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:27:13-44
+intent-filter#action:name:com.example.channel.BIND
+ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:30:13-32:29
+action#com.example.channel.BIND
+ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:31:17-67
+	android:name
+		ADDED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml:31:25-64
+uses-sdk
+INJECTED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\User\StudioProjects\LedgerSync\app\src\main\AndroidManifest.xml
